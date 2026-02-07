@@ -1,0 +1,28 @@
+[
+  {
+    "tname": "product_desc",
+    "connect": {
+      "host": "localhost",
+      "port": 3306,
+      "user": "root",
+      "password": "password",
+      "db": "mydb"
+    },
+    "nname": "商品描述翻译",
+    "sqltype": "mysql",
+    "key": "id",
+    "beforetrans": "source_text",
+    "aftertrans": "target_text",
+    "limit": 100,
+    "usemodel": {
+      "url": "https://api.openai.com/v1",
+      "model": "gpt-3.5-turbo",
+      "api_key": "sk-xxxxx"
+    },
+    "timename": "created_at",
+    "timelimit": ["2023-01-01 00:00:00", "2024-01-01 00:00:00"],
+    "otherrule": "AND status = 1",
+    "pinum": 5,
+    "workers": 10
+  }
+]
